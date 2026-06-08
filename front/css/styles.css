@@ -1,0 +1,80 @@
+/* 
+  Este archivo contiene estilos adicionales a los de Bootstrap.
+  La idea es mantener un diseño limpio y minimalista, respetando un enfoque Mobile First.
+*/
+
+body {
+  /* Color de fondo suave para diferenciar la aplicación del fondo del navegador */
+  background-color: #f5f7fb;
+}
+
+/* Tarjetas con bordes ligeramente redondeados y sombra suave para dar sensación de paneles flotantes */
+.card {
+  border-radius: 0.75rem;
+}
+
+.card-title {
+  font-size: 1.05rem;
+}
+
+/* Pequeño indicador visual del estado del item usando una banda de color en la parte superior de la tarjeta */
+.item-card-status-border {
+  border-top-width: 4px !important;
+}
+
+.item-status-pending {
+  border-top-color: #ffc107 !important;
+}
+
+.item-status-in_progress {
+  border-top-color: #0d6efd !important;
+}
+
+.item-status-completed {
+  border-top-color: #198754 !important;
+}
+
+/* Botones pequeños y consistentes dentro de las tarjetas */
+.item-card-actions .btn {
+  font-size: 0.8rem;
+}
+
+/* Estilos para estados vacíos o mensajes informativos */
+#empty-state {
+  color: #6c757d;
+}
+
+/* Aumentamos ligeramente la separación en la parte inferior en móviles
+   para evitar que los elementos queden demasiado pegados al borde. */
+@media (max-width: 576px) {
+  main.container,
+  main.container-fluid {
+    padding-bottom: 5rem;
+  }
+}
+
+/* Aseguramos buen contraste para enlaces en la navbar y el footer personalizados si se usan */
+.app-navbar a,
+.app-footer a {
+  color: #f8f9fa;
+}
+
+.app-navbar a:hover,
+.app-footer a:hover {
+  color: #e9ecef;
+}
+
+/* Altura mínima del login para ocupar toda la pantalla visible */
+#login-section {
+  background: linear-gradient(135deg, #0d6efd11, #6610f811);
+}
+
+/* Menú lateral: aseguramos buen contraste y organización vertical */
+aside .nav-link.active {
+  background-color: #0d6efd;
+}
+
+aside .nav-link {
+  font-size: 0.9rem;
+}
+

@@ -1,0 +1,69 @@
+{
+  "generado": "2026-05-25T21:19:30.333422",
+  "estadisticas": {
+    "total_registros": 250,
+    "edad_promedio": 40.1,
+    "emergencias": 54,
+    "tipo_mas_frecuente": "Psicologica"
+  },
+  "graficas": {
+    "tipos_violencia": {
+      "Psicologica": 77,
+      "Acoso": 49,
+      "Fisica": 40,
+      "Economica": 35,
+      "Otra": 26,
+      "Sexual": 23
+    },
+    "edades": {
+      "Infancia (0–11)": 35,
+      "Adolescencia (12–17)": 25,
+      "Juventud (18–28)": 35,
+      "Adultez (29–59)": 90,
+      "Persona Mayor (60+)": 65
+    },
+    "horarios_emergencias": {
+      "0": 3,
+      "1": 3,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 1,
+      "7": 1,
+      "8": 3,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 1,
+      "14": 2,
+      "15": 3,
+      "16": 1,
+      "17": 3,
+      "18": 3,
+      "20": 4,
+      "21": 3,
+      "22": 2,
+      "23": 1
+    },
+    "zonas_inseguras": {
+      "Laureles": 53,
+      "Comuna 13": 51,
+      "Bello Norte": 49,
+      "Envigado": 49,
+      "Centro": 48
+    },
+    "citas_por_profesional": {
+      "Abg. Carolina Ruiz": 81,
+      "Dra. Laura Gómez": 85,
+      "Trab. Social Patricia M.": 84
+    }
+  },
+  "imagenes": [
+    "01_tipos_violencia.png",
+    "02_edades_usuarias.png",
+    "03_horarios_emergencias.png",
+    "04_zonas_inseguras.png",
+    "05_citas_profesionales.png"
+  ]
+}

@@ -1,0 +1,134 @@
+/**
+ * globals.css — Tema Violeta Alerta Violeta + overrides Bootstrap útiles Mobile First.
+ * Paleta violeta muy moderno (morado lavanda superficial gradientes suaves emocionalmente contenidos).
+ */
+
+:root {
+  /* Paleta oficial logo Alerta Violeta */
+  --av-deep: #4c2882;
+  --av-violet-900: #4c2882;
+  --av-violet-700: #7b2d8e;
+  --av-violet-500: #9333ea;
+  --av-magenta: #d946ef;
+  --av-lav-200: #e9d5ff;
+  --av-lav-100: #faf7ff;
+  --av-soft-gray: #faf7ff;
+  --av-text: #2e1548;
+}
+
+body {
+  font-family:
+    'DM Sans',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(124, 82, 184, 0.35), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(91, 58, 140, 0.25), transparent 50%), var(--av-soft-gray);
+  color: var(--av-text);
+  min-height: 100vh;
+}
+
+body.theme-alto-contraste {
+  background: #1a0b2b;
+  color: #faf7ff;
+}
+
+body.theme-alto-contraste .card-elevada,
+body.theme-alto-contraste .input-campo {
+  background: #2e1548;
+  border-color: #a78bfa;
+  color: #faf7ff;
+}
+
+:root {
+  --bs-primary: #6f42c1;
+  --bs-secondary: #8b7abf;
+  --bs-link-color: var(--bs-primary);
+}
+
+.btn-primary {
+  box-shadow: 0 12px 30px rgba(111, 66, 193, 0.25);
+  border: none;
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+.btn-outline-primary {
+  border-width: 2px;
+}
+
+.app-shell {
+  min-height: calc(100vh - 220px);
+}
+
+.glass-soft {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(124, 82, 184, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #3b1f62 0%, #7c52b8 55%, #a98fe0 115%);
+}
+
+.emergency-hot {
+  background: radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.2), transparent 45%), #842383;
+}
+
+.min-vh-50 {
+  min-height: 50vh;
+}
+
+.soft-card-hover {
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.soft-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 40px rgba(43, 19, 70, 0.12),
+    0 0 0 1px rgba(124, 82, 184, 0.05);
+}
+
+.badge-risk-alto {
+  background: rgba(173, 32, 99, 0.16);
+  color: #961f5c;
+  border: 1px solid rgba(173, 32, 99, 0.28);
+}
+
+.badge-risk-medio {
+  background: rgba(168, 120, 0, 0.15);
+  color: #7a5410;
+  border: 1px solid rgba(168, 120, 0, 0.24);
+}
+
+.badge-risk-low {
+  background: rgba(60, 120, 60, 0.15);
+  color: #346034;
+}
+
+.av-navbar {
+  background: linear-gradient(90deg, #2f1a4f 10%, rgba(91, 58, 140, 0.98) 100%);
+}
+
+.av-navbar .nav-link:focus-visible {
+  outline: 2px solid white;
+}
+
+.av-footer {
+  background: linear-gradient(180deg, #4c2882 0%, #2e1548 100%);
+}
+
+@media (max-width: 576px) {
+  h1,
+  .display-6 {
+    font-size: clamp(1.85rem, 6vw + 0.75rem, 2.65rem);
+  }
+}
